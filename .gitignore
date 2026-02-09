@@ -18,4 +18,13 @@ data/processed/*.jsonl
 
 # Env
 .env
+backend/.env
+backend/.env.*
 frontend/.env
+frontend/.env.*
+!.env.example
+!backend/.env.example
+!frontend/.env.example
+
+# Potentially sensitive/local raw interaction data
+data/raw/user_interactions.csv
