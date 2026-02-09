@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.DS_Store
+
+# Node
+node_modules/
+frontend/dist/
+
+# Data artifacts
+data/processed/*.npy
+data/processed/*.joblib
+data/processed/*.json
+data/processed/*.csv
+data/processed/*.jsonl
+
+# Env
+.env
+frontend/.env
